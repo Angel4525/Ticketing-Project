@@ -16,4 +16,9 @@ public class TicketingProjectRestApplication {
     public ModelMapper mapper() {
         return new ModelMapper();
     }
+
+    @Bean
+    public PasswordEncoder passwordEncoder(){
+        return new BCryptPasswordEncoder();
+    }
 }
